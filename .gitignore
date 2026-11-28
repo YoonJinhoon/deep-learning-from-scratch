@@ -1,0 +1,6 @@
+# MNIST 원본/변환 데이터: 용량이 크고 dataset/mnist.py가 다시 받아 준다
+dataset/*.gz
+dataset/*.pkl
+
+__pycache__/
+*.pyc
